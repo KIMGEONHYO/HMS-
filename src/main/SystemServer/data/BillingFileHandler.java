@@ -5,7 +5,8 @@
 package data;
 
 /**
- * 결제 내역
+ * 결제 내역 기록
+ * 
  * @author wonsik
  */
 public class BillingFileHandler {

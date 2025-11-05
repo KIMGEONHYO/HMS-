@@ -9,5 +9,5 @@ package service;
  * @author wonsik
  */
 public class ReservationService {
-    System.out.println("Hello code");
+  
 }
